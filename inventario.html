@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saray | Control de inventario</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <aside class="menu">
+
+        <div class="marca">
+            <img src="imagenes/saray logo.jpeg" alt="Logo Saray">
+        </div>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="inventario.html" class="activo">Inventario</a>
+            <a href="#">Registrar venta</a>
+            <a href="historial.html">Historial de ventas</a>
+        </nav>
+
+        <div class="pie-menu">
+            Gestión comercial | 2026
+        </div>
+
+    </aside>
+
+    <main class="contenido">
+
+        <header>
+            <h3>Panel de administración</h3>
+            <span class="usuario">Administrador</span>
+        </header>
+
+        <section class="bienvenida">
+            <h1>Control de inventario</h1>
+            <p>Consulta y controla las existencias de Saray.</p>
+        </section>
+
+        <section class="tarjetas">
+
+            <div class="tarjeta">
+                <h3>Unidades disponibles</h3>
+                <strong id="unidadesInventario">0</strong>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Valor del inventario</h3>
+                <strong id="valorInventario">$0</strong>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Productos con stock bajo</h3>
+                <strong id="stockBajo">0</strong>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Productos agotados</h3>
+                <strong id="productosAgotados">0</strong>
+            </div>
+
+        </section>
+
+        <section class="panel">
+
+            <h2>Existencias de productos</h2>
+
+            <div class="filtros-inventario">
+
+                <input type="search"
+                       id="buscarInventario"
+                       placeholder="Buscar producto..."
+                       aria-label="Buscar producto">
+
+                <select id="filtroEstado"
+                        aria-label="Filtrar por disponibilidad">
+
+                    <option value="todos">
+                        Todos los estados
+                    </option>
+
+                    <option value="disponible">
+                        Disponible
+                    </option>
+
+                    <option value="bajo">
+                        Stock bajo
+                    </option>
+
+                    <option value="agotado">
+                        Agotado
+                    </option>
+
+                </select>
+
+            </div>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Código</th>
+                        <th>Producto</th>
+                        <th>Categoría</th>
+                        <th>Precio unitario</th>
+                        <th>Stock</th>
+                        <th>Valor total</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tablaInventario"></tbody>
+
+            </table>
+
+            <p class="nota-inventario">
+                Se considera stock bajo cuando un producto
+                tiene entre 1 y 5 unidades disponibles.
+            </p>
+
+        </section>
+
+        <footer>
+            <strong>SARAY</strong>
+            <p>Sistema de gestión de ventas e inventario</p>
+            <em>Tu estilo, siempre contigo.</em>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

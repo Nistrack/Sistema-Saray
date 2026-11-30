@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saray | Bolsos y Accesorios</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <aside class="menu">
+
+        <div class="marca">
+            <img src="imagenes/saray logo.jpeg" alt="Logo Saray">
+        </div>
+
+        <nav>
+            <a href="index.html" class="activo">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="inventario.html">Inventario</a>
+            <a href="ventas.html">Registrar venta</a>
+            <a href="historial.html">Historial de ventas</a>
+        </nav>
+
+        <div class="pie-menu">
+            Gestión comercial | 2026
+        </div>
+
+    </aside>
+
+    <main class="contenido">
+
+        <header>
+            <h3>Panel de administración</h3>
+            <span class="usuario">Administrador</span>
+        </header>
+
+        <section class="bienvenida">
+            <h1>Bienvenido a Saray</h1>
+            <p>Gestiona tus bolsos, accesorios, inventario y ventas.</p>
+        </section>
+
+        <section class="tarjetas">
+
+            <div class="tarjeta">
+                <h3>Productos registrados</h3>
+                <strong id="totalProductos">0</strong>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Unidades en stock</h3>
+                <strong id="totalInventario">0</strong>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Ventas realizadas</h3>
+                <strong id="totalVentas">0</strong>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Ingresos totales</h3>
+                <strong id="totalIngresos">$0</strong>
+            </div>
+
+        </section>
+
+        <section class="panel">
+
+            <h2>Ventas recientes</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Fecha</th>
+                        <th>Producto</th>
+                        <th>Cantidad</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+
+                <tbody id="ventasRecientes">
+                    <tr>
+                        <td colspan="4">
+                            No hay ventas registradas.
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </section>
+
+        <footer>
+            <strong>SARAY</strong>
+            <p>Sistema de gestión de ventas e inventario</p>
+            <em>Tu estilo, siempre contigo.</em>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+

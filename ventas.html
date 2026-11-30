@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saray | Registro de ventas</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <aside class="menu">
+
+        <div class="marca">
+            <img src="imagenes/saray logo.jpeg" alt="Logo Saray">
+        </div>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="inventario.html">Inventario</a>
+            <a href="ventas.html" class="activo">Registrar venta</a>
+            <a href="historial.html">Historial de ventas</a>
+        </nav>
+
+        <div class="pie-menu">
+            Gestión comercial | 2026
+        </div>
+
+    </aside>
+
+    <main class="contenido">
+
+        <header>
+            <h3>Panel de administración</h3>
+            <span class="usuario">Administrador</span>
+        </header>
+
+        <section class="bienvenida">
+            <h1>Registrar venta</h1>
+            <p>Registra las compras de los clientes de Saray.</p>
+        </section>
+
+        <form id="formVenta">
+
+            <div class="contenedor-venta">
+
+                <section class="panel">
+
+                    <h2>Información de la venta</h2>
+
+                    <div class="formulario-venta">
+
+                        <div class="campo">
+                            <label for="clienteVenta">
+                                Nombre del cliente
+                            </label>
+
+                            <input type="text"
+                                   id="clienteVenta"
+                                   placeholder="Nombre del cliente"
+                                   required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="productoVenta">
+                                Seleccionar producto
+                            </label>
+
+                            <select id="productoVenta" required>
+                                <option value="">
+                                    Seleccionar producto
+                                </option>
+                            </select>
+                        </div>
+
+                        <div class="campo">
+                            <label for="cantidadVenta">
+                                Cantidad
+                            </label>
+
+                            <input type="number"
+                                   id="cantidadVenta"
+                                   min="1"
+                                   step="1"
+                                   value="1"
+                                   required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="metodoPago">
+                                Método de pago
+                            </label>
+
+                            <select id="metodoPago" required>
+                                <option value="">
+                                    Seleccionar método
+                                </option>
+                                <option value="Efectivo">
+                                    Efectivo
+                                </option>
+                                <option value="Nequi">
+                                    Nequi
+                                </option>
+                                <option value="Daviplata">
+                                    Daviplata
+                                </option>
+                                <option value="Transferencia">
+                                    Transferencia bancaria
+                                </option>
+                                <option value="Tarjeta">
+                                    Tarjeta
+                                </option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <p id="disponibilidadVenta">
+                        Selecciona un producto.
+                    </p>
+
+                </section>
+
+                <section class="panel resumen-venta">
+
+                    <h2>Resumen de venta</h2>
+
+                    <div class="detalle-venta">
+                        <span>Precio unitario</span>
+                        <strong id="precioVenta">$0</strong>
+                    </div>
+
+                    <div class="detalle-venta">
+                        <span>Cantidad seleccionada</span>
+                        <strong id="resumenCantidad">0</strong>
+                    </div>
+
+                    <hr>
+
+                    <div class="total-venta">
+                        <span>Total a pagar</span>
+                        <strong id="totalVenta">$0</strong>
+                    </div>
+
+                    <button type="submit"
+                            class="btn-principal btn-venta">
+                        Confirmar venta
+                    </button>
+
+                    <button type="button"
+                            id="cancelarVenta"
+                            class="btn-secundario btn-venta">
+                        Cancelar
+                    </button>
+
+                    <p id="mensajeVenta" role="status"></p>
+
+                </section>
+
+            </div>
+
+        </form>
+
+        <footer>
+            <strong>SARAY</strong>
+            <p>Sistema de gestión de ventas e inventario</p>
+            <em>Tu estilo, siempre contigo.</em>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
